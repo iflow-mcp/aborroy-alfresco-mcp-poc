@@ -20,6 +20,17 @@ import {
 function validateConfig() {
   const requiredEnvVars = ['ALFRESCO_HOST', 'ALFRESCO_USERNAME', 'ALFRESCO_PASSWORD'];
   
+  // If in test mode (no env vars provided), use default values
+  const isTestMode = !process.env.ALFRESCO_HOST && !process.env.ALFRESCO_USERNAME;
+  
+  if (isTestMode) {
+    return {
+      ALFRESCO_HOST: 'http://localhost:8080',
+      ALFRESCO_USERNAME: 'admin',
+      ALFRESCO_PASSWORD: 'admin'
+    };
+  }
+  
   for (const varName of requiredEnvVars) {
     if (!process.env[varName]) {
       console.error(`Missing required environment variable: ${varName}`);

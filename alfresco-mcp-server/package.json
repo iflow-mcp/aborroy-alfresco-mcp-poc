@@ -1,16 +1,1 @@
-{
-  "name": "alfresco-mcp-server",
-  "version": "1.0.0",
-  "description": "Alfresco REST + Model Context Protocol",
-  "type": "module",
-  "scripts": {
-    "start": "node alfresco-rest-server.js"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "latest",
-    "dotenv": "^16.4.7"
-  },
-  "engines": {
-    "node": ">=18"
-  }
-}
+{"name": "@iflow-mcp/aborroy-alfresco-mcp-server", "version": "1.0.0", "description": "Alfresco REST + Model Context Protocol", "type": "module", "scripts": {"start": "node alfresco-rest-server.js"}, "bin": {"iflow-mcp_aborroy-alfresco-mcp-server": "alfresco-rest-server.js"}, "dependencies": {"@modelcontextprotocol/sdk": "latest", "dotenv": "^16.4.7"}, "engines": {"node": ">=18"}}
